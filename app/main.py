@@ -2,6 +2,7 @@
 Main application entry point.
 """
 
+import utils.session
 import os
 from fastapi import FastAPI
 from fastapi.staticfiles import StaticFiles
